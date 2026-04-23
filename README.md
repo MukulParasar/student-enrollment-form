@@ -161,6 +161,4 @@ Student-Enrollment-Form/
 - Database used: `SCHOOL-DB`  
 - Relation used: `STUDENT-TABLE`  
 - Primary Key: `Roll_No`  
-- API base URL:  
-
-http://api.login2explore.com:5577
+- API base URL: http://api.login2explore.com:5577
